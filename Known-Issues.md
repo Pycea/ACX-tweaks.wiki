@@ -1,0 +1,5 @@
+This page lists known issues with the ACX Tweaks extension and possible fixes. If you find a bug not listed here, please [raise an issue](https://github.com/Pycea/ACX-tweaks/issues).
+
+### Reply button missing on posts (<0.15)
+
+Substack finally got around to removing the heart button, which messed up the formatting. Can be fixed by turning off the "Hide hearts" option. Fixed in version 0.16.
