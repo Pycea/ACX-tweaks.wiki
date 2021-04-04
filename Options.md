@@ -9,10 +9,13 @@ Makes the blog look more like the old blog, [Slate Star Codex](https://web.archi
 ### Hide subscriber only posts
 Hide posts that are only available to subscribers. This works both on the main page and for articles underneath posts.
 
+### Popup dark mode
+Makes the settings popup dark mode. This does not effect the rest of the page as that level of styling is best left to the professionals. You might check out an extension like [Dark Reader](https://darkreader.org/) for that.
+
 # Comments
 
-### Hide hearts
-Hide the reactions (currently only hearts) on posts. However, this doesn't hide the marker that the author has liked a post.
+### Show hearts
+Re-add the hearts to comments. Only people who have this extension or [EdwardScizorhands'](https://github.com/EdwardScizorhands/ACX-simple) will be able to see hearts also, so they won't be as active as they were before. However, with enough users, there may still be some activity and use.
 
 ### Show full comment date
 Shows the full date and time that a comment was posted, instead of a relative time or just the day. By default, it will use 12 hour time. However, this will not work properly if the "Load new pages dynamically" option is checked.
@@ -26,25 +29,32 @@ Highlights comments that haven't been seen yet. Comments are considered seen if 
 ### New comment time range
 Provides a way for comments to be shown as new if they were posted within a certain time. For example, if the time is set to 3 days, then any comments posted in the last 3 days will show as new, even if they have already been seen. The available units are days, hours, and minutes, and the number can be set to any positive integer, or 0 to disable the feature.
 
-### Add parent links
-Adds links to the bottom of each comment with a link that takes you to the parent comment. Top level comments have a link to take you to the top of the comment page instead.
-
 ### Apply comment styling
 Applies basic Markdown styling to the contents of comments. Currently the supported features are
-- italics, denoted by surrounding a word or phrase with asterisks
+- italics, denoted by surrounding a word or phrase with asterisks or underscores
     - \*italic\* or \*italic phrase\*
-    - this will not work: not\*italic\* or 3 * 4 * 5
+    - \_italic\_ or \_italic phrase\_
+    - this will not work: not\*italic\* or 3 * 4 * 5 or \_var\_name
 - blockquotes, for lines starting with one or more ">"
     - \> quoted text
     - \> \> double quoted text
 - Markdown style text links, of the form \[text](link)
     - A link to \[the extension](https://github.com/Pycea/ACX-tweaks)
 
+### Add parent links
+Adds links to the bottom of each comment with a link that takes you to the parent comment. Top level comments have a link to take you to the top of the comment page instead.
+
+### Hide profile badges
+Hides the blue circles next to some commenter's pictures.
+
 ### Load all comments
 Loads all the comments for a post when the page is first loaded by repeatedly expanding and "Load more" buttons. On pages with a large number of comments, this might cause some slowdown, but is generally manageable.
 
 ### Hide new comment button
 Hides the buttons that come up if new comments are posted while you're reading.
+
+### Hide user comments
+Hides comments by the listed users, and all child comments of their comment. Usernames can be given in a comma separated list.
 
 # Keyboard shortcuts
 
@@ -69,10 +79,49 @@ Same behavior as jumping to the next comment, but only jumps to unread comments.
 ### Jump to parent comment
 If the top of the screen is in the middle of a comment, jumps to the top of that comment. If already at the top of a comment, jumps to the top of the parent comment. Does nothing if at a top level comment.
 
+# Advanced
+
+See the [Customization](https://github.com/Pycea/ACX-tweaks/wiki/Customization) page for examples.
+
+### Custom CSS
+Applies the given custom CSS to the page.
+
+### Custom onStart JS
+Runs the custom JS when the extension is first loaded. If "Load new pages dynamically" is turned on, this runs only once when you first navigate to ACX, but not when you click on a different post.
+
+### Custom onPageChange JS
+Run the custom JS when a new page is navigated to. This runs at the same time as onLoad, unless "Load new pages dynamically" is turn on in which case it also runs each time you navigate to a new post.
+
+### Custom onLoad JS
+Run the custom JS when the DOM is loaded. If "Load new pages dynamically" is turned on, this runs at some point after onPageChange, even though the DOM is technically only loaded once.
+
+### Debug
+Prints out debugging info the the console if the debug handle matches the string in the field. You can specify multiple handles separated by commas, and glob notation is supported, e.g. `option*,mutationType` matches any debug handle starting with `option` as well as the handle `mutationType`.
+
+Debug handles:
+```
+option*
+    optionInitial: initial option values
+    optionGet: receive option change
+    optionSet: setting option value
+processComment: each comment processed
+mutation*
+    mutationType: known types of mutation
+    mutationOther: other mutations
+keyPress*
+    keyPress: each key press
+    keyPressBinary: binary search internals
+updateCheck: related to update checks
+pageLoadFsm: related to page loading events
+func*
+    func_<func_name>: function calls that are called a lot and probably not too useful
+    funcs_<func_name>: other function calls
+```
+
 # If you're having issues
 
 ### Load new pages dynamically
-By default, Substack doesn't go to links like a normal website, it just switches out the content underneath you and fakes a URL change. For technical reasons, the extension forces a page load whenever you click a link. However, this takes a little longer to load. If you want to reduce load times, you can enable this option, but some features won't work properly, such as showing the full date of comments.
+By default, Substack doesn't go to links like a normal website, it just switches out the content underneath you and fakes a URL change. For technical reasons, the extension forces a page load whenever you click a link. This may take a little longer to load, although the difference usually isn't too noticeable. If you want to reduce load times, you can enable this option, but the comments may be out of order (due to a Substack issue), and things may occasionally break.
 
 ### Reset all data
 Deletes all local data the extension has and reset the options to defaults. Use this if something breaks and refreshing doesn't fix it. Note that this will delete data about which comments have been seen.
