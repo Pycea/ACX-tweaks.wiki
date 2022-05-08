@@ -123,8 +123,5 @@ func*
 
 # If you're having issues
 
-### Load new pages dynamically
-By default, Substack doesn't go to links like a normal website, it just switches out the content underneath you and fakes a URL change. For technical reasons, the extension forces a page load whenever you click a link. This may take a little longer to load, although the difference usually isn't too noticeable. If you want to reduce load times, you can enable this option, but the comments may be out of order (due to a Substack issue), and things may occasionally break.
-
 ### Reset all data
 Deletes all local data the extension has and reset the options to defaults. Use this if something breaks and refreshing doesn't fix it. Note that this will delete data about which comments have been seen.
