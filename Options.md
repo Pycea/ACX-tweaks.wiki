@@ -14,6 +14,9 @@ Makes the settings popup dark mode. This does not effect the rest of the page as
 
 # Comments
 
+### Remove comments
+Hides the comments section entirely. This can be useful for reducing page load lag somewhat.
+
 ### Show hearts
 Re-add the hearts to comments. Only people who have this extension or [EdwardScizorhands'](https://github.com/EdwardScizorhands/ACX-simple) will be able to see hearts also, so they won't be as active as they were before. However, with enough users, there may still be some activity and use.
 
