@@ -6,9 +6,6 @@ Fixes the top banner so that it only appears when you scroll to the top of the p
 ### Use old styling
 Makes the blog look more like the old blog, [Slate Star Codex](https://web.archive.org/web/20200601140029/https://slatestarcodex.com/). Keeps the post and comment styles, as well as the date formats and new post indicators.
 
-### Hide subscriber only posts
-Hide posts that are only available to subscribers. This works both on the main page and for articles underneath posts.
-
 ### Popup dark mode
 Makes the settings popup dark mode. This does not effect the rest of the page as that level of styling is best left to the professionals. You might check out an extension like [Dark Reader](https://darkreader.org/) for that.
 
