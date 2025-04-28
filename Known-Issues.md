@@ -1,5 +1,8 @@
 This page lists known issues with the ACX Tweaks extension and possible fixes. If you find a bug not listed here, please [raise an issue](https://github.com/Pycea/ACX-tweaks/issues).
 
+### The extension only works when I click on the icon
+If you are using Firefox, then by default extensions need to be explicitly enabled to automatically run. Right click the icon, then under "Extension Can Read and Change Data", choose "Always Allow on www.astralcodexten.com".
+
 ### Everything is broken (< 2.0)
 Over the years, Substack has changed significantly, and so the old version lost much of its functionality. Check your version in the bottom right corner of the popup. You may have to accept new permissions to update the extension, or you can force an update by removing and reinstalling it.
 
