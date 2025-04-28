@@ -1,9 +1,6 @@
 This page lists known issues with the ACX Tweaks extension and possible fixes. If you find a bug not listed here, please [raise an issue](https://github.com/Pycea/ACX-tweaks/issues).
 
-### Reply button missing on posts (< 0.16)
+### Everything is broken (< 2.0)
+Over the years, Substack has changed significantly, and so the old version lost much of its functionality. Check your version in the bottom right corner of the popup. You may have to accept new permissions to update the extension, or you can force an update by removing and reinstalling it.
 
-Substack finally got around to removing the heart button, which messed up the formatting. Can be fixed by turning off the "Hide hearts" option. Fixed in version 0.16.
-
-### Posts continuously refreshing (<= 0.23)
-
-Check the "Load new pages dynamically" option at the bottom of the option list.
+The new "host" permission is needed for www.astralcodexten.com to block the site from loading comments itself and build the comments manually, as well as affect the layout in other ways. This prevents a lot of the slow and laggy processing Substack does. The new permission will say something like "Access your data for www.astralcodexten.com". No data is gathered, and the extension code is unobfuscated (see the [Privacy Policy](https://github.com/Pycea/ACX-tweaks/wiki/Privacy-policy)).
