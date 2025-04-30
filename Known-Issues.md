@@ -7,3 +7,6 @@ If you are using Firefox, then by default extensions need to be explicitly enabl
 Over the years, Substack has changed significantly, and so the old version lost much of its functionality. Check your version in the bottom right corner of the popup. You may have to accept new permissions to update the extension, or you can force an update by removing and reinstalling it.
 
 The new "host" permission is needed for www.astralcodexten.com to block the site from loading comments itself and build the comments manually, as well as affect the layout in other ways. This prevents a lot of the slow and laggy processing Substack does. The new permission will say something like "Access your data for www.astralcodexten.com". No data is gathered, and the extension code is unobfuscated (see the [Privacy Policy](https://github.com/Pycea/ACX-tweaks/wiki/Privacy-policy)).
+
+### Individual comment threads don't work on Android (< 2.2)
+Fixed in version 2.2.
