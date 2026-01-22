@@ -6,6 +6,15 @@ Here are some examples of what can be done:
 
 # CSS Changes
 
+## Removing Substack table of contents
+To remove the table of contents bar on the left side of the page, add this to the "Custom CSS" field:
+
+```
+button[aria-label="Table of Contents"] {
+    display: none;
+}
+```
+
 ## Margin width
 You can change the margin width for the post and comments. To the "Custom CSS" field, add:
 
