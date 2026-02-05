@@ -3,6 +3,9 @@ This page lists known issues with the ACX Tweaks extension and possible fixes. I
 ### The extension only works when I click on the icon
 If you are using Firefox, then by default extensions need to be explicitly enabled to automatically run. Right click the icon, then under "Extension Can Read and Change Data", choose "Always Allow on www.astralcodexten.com".
 
+### Dark Reader doesn't work for old styling
+In Firefox, the Dark Reader extension doesn't properly detect the application of old styling. This can be somewhat fixed by clicking the extension popup, clicking the More tab, and the setting the Theme generation mode to something else. The results aren't ideal, but are better than nothing.
+
 ### Everything is broken (< 2.0)
 Over the years, Substack has changed significantly, and so the old version lost much of its functionality. Check your version in the bottom right corner of the popup. You may have to accept new permissions to update the extension, or you can force an update by removing and reinstalling it.
 
