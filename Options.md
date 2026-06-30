@@ -6,9 +6,6 @@ Makes the settings popup dark mode. This does not effect the rest of the page as
 ### Use old styling
 Makes the blog look more like the old blog, [Slate Star Codex](https://slatestarcodex.com/). Keeps the post and comment styles, as well as the date formats and new post indicators.
 
-### Fix header
-Fixes the top banner so that it only appears when you scroll to the top of the page. Normally, it appears if you scroll up even a little, and is generally quite useless.
-
 ### Zen mode
 Removes the like and share prompts from the post, as well as the footer listing more posts.
 
@@ -41,9 +38,6 @@ If showing the full comment date, the time will be shown using the 24 hour time 
 
 ### Show hearts
 Re-add the hearts to comments. Only people who have this extension or one that adds back heart functionality like [EdwardScizorhands'](https://github.com/EdwardScizorhands/ACX-simple) or [Astral Codex Eleven](https://github.com/maksverver/astral-codex-eleven) will be able to see hearts also, so they won't be as active as they were before. However, with enough users, there may still be some activity and use.
-
-### Add parent links
-Adds links to the bottom of each comment with a link that takes you to the parent comment. Top level comments have a link to take you to the top of the comment page instead.
 
 # Comment Visibility
 
